@@ -2,7 +2,14 @@
 
 \
 []()
+**홈**
+- [/home/recommend/ - 추천상품](https://github.com/dudgns3tp/Idus-Server/wiki/추천상품)
+
+\
+[]()
 **카테고리**
 - [/category/filter/?minPrice={minPrice}&maxPrice={maxPrice} - 가격 필터링](https://github.com/dudgns3tp/Idus-Server/wiki/가격-필터링)
+
+
 
 
