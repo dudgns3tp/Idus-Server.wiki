@@ -2,7 +2,7 @@
 
 \
 []()
-**홈**
+## **홈**
 - [/home/recommend/ - 추천상품](https://github.com/dudgns3tp/Idus-Server/wiki/추천상품)
 - [/home/banner/ -배너](https://github.com/dudgns3tp/Idus-Server/wiki/배너)
 
