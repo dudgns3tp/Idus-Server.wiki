@@ -5,6 +5,7 @@
 ## **홈**
 - [/home/recommend/ - 추천상품](https://github.com/dudgns3tp/Idus-Server/wiki/추천상품)
 - [/home/banner/ -배너](https://github.com/dudgns3tp/Idus-Server/wiki/배너)
+- [/home/like/ - 좋아요 토글](https://github.com/dudgns3tp/Idus-Server/wiki/좋아요토글)
 
 \
 []()
